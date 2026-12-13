@@ -1,0 +1,84 @@
+scene 0: Street Argument (street, dusk)
+   using mannequins ['/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple', '/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple']; idle=/Game/Characters/Mannequins/Anims/Unarmed/MM_Idle.MM_Idle, walk=/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd.M
+   using MetaHumans ['/Game/MetaHumans/Dell/BP_Dell', '/Game/MetaHumans/Detective/BP_Detective']
+   cast: MAYA -> /Game/MetaHumans/Maya/BP_Maya, JUNE -> /Game/MetaHumans/June/BP_June
+   [world] exposure fixed at EV100 8.2 (set: auto_exposure_min_brightness, auto_exposure_max_brightness, auto_exposure_bias, bloom_intensity, vignette_intensity, film_grain_intensity, scene_fringe_intensity)
+   [world] street / dusk / clear: 8 ground pieces, 224 still parts, 35 animated parts, 0 event(s)
+   clothes MAYA: added
+   body acting for MAYA: 2 arm gestures, 6 nods
+   Face MAYA: 42 face curves on MetaHuman face
+   clothes JUNE: added
+   body acting for JUNE: 2 arm gestures, 5 nods
+   Face JUNE: 43 face curves on MetaHuman face
+   WARN could not set 'draw_debug_tracking_target' on <Struct 'CameraLookatTrackingSettings' (0x00000239CB7A9880) {enable_look_at_tracking: True, draw_debug_look_at_tracking_position: False, look_at_tracking_interp_speed: 0.000000, actor_to_track: "/Game/GeneratedCutscenes/Maps/nf13_S00_Map.nf13_S00_Map:PersistentLevel.BP_Maya_C_0", relative_offset: {x: 0.000000, y: 0.000000, z: 152.000000}, allow_roll: False}>: CameraLookatTrackingSettings: Failed to find property 'draw_debug_tracking_target' for attri
+   Created /Game/GeneratedCutscenes/LS_nf13_S00_Street_Argument: 4 shots, 469 frames @ 24 fps
+     shot 1: two_shot 35mm push_in on MAYA [0-126]
+     shot 2: over_the_shoulder 60mm static on JUNE [126-228]
+     shot 3: close_up 80mm dolly_right on MAYA [228-340]
+     shot 4: over_the_shoulder 55mm push_in on JUNE [340-469]
+     [  24-120 ] MAYA (angry): You promised you would never leave me behind again.
+     [ 126-222 ] JUNE (angry): I had to go, Maya, you do not understand.
+     [ 228-334 ] MAYA (angry): Do not tell me what I understand or do not.
+     [ 340-445 ] JUNE (angry): Then listen to me now before it is too late.
+  built /Game/GeneratedCutscenes/LS_nf13_S00_Street_Argument.LS_nf13_S00_Street_Argument map /Game/GeneratedCutscenes/Maps/nf13_S00_Map.nf13_S00_Map
+scene 1: The Hit (street, dusk)
+   using mannequins ['/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple', '/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple']; idle=/Game/Characters/Mannequins/Anims/Unarmed/MM_Idle.MM_Idle, walk=/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd.M
+   using MetaHumans ['/Game/MetaHumans/Dell/BP_Dell', '/Game/MetaHumans/Detective/BP_Detective']
+   cast: JUNE -> /Game/MetaHumans/June/BP_June, MAYA -> /Game/MetaHumans/Maya/BP_Maya
+   [world] exposure fixed at EV100 8.2 (set: auto_exposure_min_brightness, auto_exposure_max_brightness, auto_exposure_bias, bloom_intensity, vignette_intensity, film_grain_intensity, scene_fringe_intensity)
+   [world] street / dusk / clear: 8 ground pieces, 239 still parts, 7 animated parts, 1 event(s)
+   clothes JUNE: added
+   body acting for JUNE: 0 arm gestures, 0 nods
+   Face JUNE: 18 face curves on MetaHuman face
+   clothes MAYA: added
+   body acting for MAYA: 0 arm gestures, 0 nods
+   Face MAYA: 18 face curves on MetaHuman face
+   WARN could not set 'draw_debug_tracking_target' on <Struct 'CameraLookatTrackingSettings' (0x0000023A23183680) {enable_look_at_tracking: True, draw_debug_look_at_tracking_position: False, look_at_tracking_interp_speed: 0.000000, actor_to_track: "/Game/GeneratedCutscenes/Maps/nf13_S01_Map.nf13_S01_Map:PersistentLevel.BP_June_C_0", relative_offset: {x: 0.000000, y: 0.000000, z: 152.000000}, allow_roll: False}>: CameraLookatTrackingSettings: Failed to find property 'draw_debug_tracking_target' for attri
+   Created /Game/GeneratedCutscenes/LS_nf13_S01_The_Hit: 6 shots, 384 frames @ 24 fps
+     shot 1: medium 40mm dolly_right on JUNE [0-62]
+     shot 2: wide 28mm dolly_right on MAYA [62-152]
+     shot 3: wide 35mm dolly_right on MAYA [152-232]
+     shot 4: wide 28mm dolly_right on MAYA [232-274]
+     shot 5: close_up 55mm dolly_right on JUNE [274-341]
+     shot 6: wide 22mm dolly_right on JUNE [341-384]
+  built /Game/GeneratedCutscenes/LS_nf13_S01_The_Hit.LS_nf13_S01_The_Hit map /Game/GeneratedCutscenes/Maps/nf13_S01_Map.nf13_S01_Map
+scene 2: Parking Lot Shootout (parking_lot, night)
+   using mannequins ['/Game/Characters/Mannequins/Meshes/SKM_Manny_Simple.SKM_Manny_Simple', '/Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple']; idle=/Game/Characters/Mannequins/Anims/Unarmed/MM_Idle.MM_Idle, walk=/Game/Characters/Mannequins/Anims/Unarmed/Walk/MF_Unarmed_Walk_Fwd.M
+   using MetaHumans ['/Game/MetaHumans/Dell/BP_Dell', '/Game/MetaHumans/Detective/BP_Detective', '/Game/MetaHumans/June/BP_June', '/Game/MetaHumans/Korr/BP_Korr']
+   cast: JUNE -> /Game/MetaHumans/June/BP_June, VANCE -> /Game/MetaHumans/Vance/BP_Vance, KORR -> /Game/MetaHumans/Korr/BP_Korr, DELL -> /Game/MetaHumans/Dell/BP_Dell
+   [world] exposure fixed at EV100 3.4 (set: auto_exposure_min_brightness, auto_exposure_max_brightness, auto_exposure_bias, bloom_intensity, vignette_intensity, film_grain_intensity, scene_fringe_intensity)
+   [world] parking_lot / night / clear: 28 ground pieces, 266 still parts, 8 animated parts, 39 event(s)
+   clothes JUNE: added
+   body acting for JUNE: 0 arm gestures, 0 nods
+   [world] JUNE: pistol attached to hand_r at (-8.7, 2.2, 3.8) rot (-30.6, -0.0, 180.0)
+   Face JUNE: 16 face curves on MetaHuman face
+   clothes VANCE: added
+   body acting for VANCE: 0 arm gestures, 0 nods
+   [world] VANCE: pistol attached to hand_r at (-8.7, 2.2, 3.8) rot (-30.6, 0.0, -180.0)
+   Face VANCE: 18 face curves on MetaHuman face
+   clothes KORR: added
+   body acting for KORR: 0 arm gestures, 0 nods
+   [world] KORR: pistol attached to hand_r at (-8.7, 2.2, 3.8) rot (-30.6, -0.0, 180.0)
+   Face KORR: 18 face curves on MetaHuman face
+   clothes DELL: added
+   body acting for DELL: 0 arm gestures, 0 nods
+   [world] DELL: pistol attached to hand_r at (-8.7, 2.2, 3.8) rot (-30.6, -0.0, 180.0)
+   Face DELL: 18 face curves on MetaHuman face
+   WARN could not set 'draw_debug_tracking_target' on <Struct 'CameraLookatTrackingSettings' (0x000002341065A680) {enable_look_at_tracking: True, draw_debug_look_at_tracking_position: False, look_at_tracking_interp_speed: 0.000000, actor_to_track: "/Game/GeneratedCutscenes/Maps/nf13_S02_Map.nf13_S02_Map:PersistentLevel.BP_June_C_0", relative_offset: {x: 0.000000, y: 0.000000, z: 152.000000}, allow_roll: False}>: CameraLookatTrackingSettings: Failed to find property 'draw_debug_tracking_target' for attri
+   WARN could not set 'draw_debug_tracking_target' on <Struct 'CameraLookatTrackingSettings' (0x000002347BCA8A80) {enable_look_at_tracking: True, draw_debug_look_at_tracking_position: False, look_at_tracking_interp_speed: 0.000000, actor_to_track: "/Game/GeneratedCutscenes/Maps/nf13_S02_Map.nf13_S02_Map:PersistentLevel.BP_Dell_C_0", relative_offset: {x: 0.000000, y: 0.000000, z: 152.000000}, allow_roll: False}>: CameraLookatTrackingSettings: Failed to find property 'draw_debug_tracking_target' for attri
+   Created /Game/GeneratedCutscenes/LS_nf13_S02_Parking_Lot_Shootout: 12 shots, 576 frames @ 24 fps
+     shot 1: wide 26mm dolly_right on JUNE [0-72]
+     shot 2: close_up 55mm dolly_right on JUNE [72-122]
+     shot 3: medium 38mm dolly_right on DELL [122-169]
+     shot 4: medium 32mm dolly_right on VANCE [169-210]
+     shot 5: over_the_shoulder 35mm dolly_right on JUNE [210-247]
+     shot 6: medium 40mm dolly_right on JUNE [247-272]
+     shot 7: medium 32mm dolly_right on KORR [272-313]
+     shot 8: wide 20mm dolly_right on JUNE [313-350]
+     shot 9: close_up 60mm dolly_right on DELL [350-376]
+     shot 10: medium 32mm dolly_right on DELL [376-416]
+     shot 11: medium 40mm dolly_right on JUNE [416-474]
+     shot 12: wide 22mm dolly_right on JUNE [474-576]
+  built /Game/GeneratedCutscenes/LS_nf13_S02_Parking_Lot_Shootout.LS_nf13_S02_Parking_Lot_Shootout map /Game/GeneratedCutscenes/Maps/nf13_S02_Map.nf13_S02_Map
+render started -> C:/Users/rishi/OneDrive/Documents/Unreal Projects/CutsceneTest/Saved/MovieRenders\nf13
+done

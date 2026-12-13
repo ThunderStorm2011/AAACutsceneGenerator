@@ -1,0 +1,7 @@
+{
+ "MAYA": "{\"age\": \"adult\", \"facial_hair\": \"none\", \"hair_style\": \"ponytail\", \"sex\": \"female\", \"skin\": \"tan\"}",
+ "JUNE": "{\"age\": \"adult\", \"facial_hair\": \"none\", \"hair_style\": \"bob\", \"sex\": \"female\", \"skin\": \"light\"}",
+ "VANCE": "{\"age\": \"adult\", \"facial_hair\": \"stubble\", \"hair_style\": \"buzz\", \"sex\": \"male\", \"skin\": \"medium\"}",
+ "KORR": "{\"age\": \"adult\", \"facial_hair\": \"beard\", \"hair_style\": \"bald\", \"sex\": \"male\", \"skin\": \"light\"}",
+ "DELL": "{\"age\": \"adult\", \"facial_hair\": \"mustache\", \"hair_style\": \"short\", \"sex\": \"male\", \"skin\": \"tan\"}"
+}

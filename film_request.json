@@ -1,0 +1,13 @@
+{
+ "logline": "A hectic, violent crime story told in three scenes, with no gore. Scene 1: two sisters, MAYA and JUNE, talk and argue on a city street at dusk; they talk. Scene 2: MAYA storms off and steps into the road, a speeding car runs her down and she dies; JUNE watches in shock. Scene 3: later that night in a parking lot, JUNE, the survivor, is cornered by the driver's three gunmen (VANCE, KORR and DELL) and a loud shootout breaks out; JUNE shoots them down one by one and survives.",
+ "minutes": 1,
+ "mood": "tense, hectic crime thriller, gritty realism, harsh night light",
+ "seed": 7,
+ "looks": {
+  "MAYA": {"sex": "female", "age": "adult", "hair_style": "ponytail", "skin": "tan", "facial_hair": "none"},
+  "JUNE": {"sex": "female", "age": "adult", "hair_style": "bob", "skin": "light", "facial_hair": "none"},
+  "VANCE": {"sex": "male", "age": "adult", "hair_style": "buzz", "skin": "medium", "facial_hair": "stubble"},
+  "KORR": {"sex": "male", "age": "adult", "hair_style": "bald", "skin": "light", "facial_hair": "beard"},
+  "DELL": {"sex": "male", "age": "adult", "hair_style": "short", "skin": "tan", "facial_hair": "mustache"}
+ }
+}

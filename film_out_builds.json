@@ -1,0 +1,23 @@
+[
+ {
+  "sequence": "/Game/GeneratedCutscenes/LS_nf13_S00_Street_Argument.LS_nf13_S00_Street_Argument",
+  "map": "/Game/GeneratedCutscenes/Maps/nf13_S00_Map.nf13_S00_Map",
+  "name": "LS_nf13_S00_Street_Argument",
+  "index": 0,
+  "tag": "S00"
+ },
+ {
+  "sequence": "/Game/GeneratedCutscenes/LS_nf13_S01_The_Hit.LS_nf13_S01_The_Hit",
+  "map": "/Game/GeneratedCutscenes/Maps/nf13_S01_Map.nf13_S01_Map",
+  "name": "LS_nf13_S01_The_Hit",
+  "index": 1,
+  "tag": "S01"
+ },
+ {
+  "sequence": "/Game/GeneratedCutscenes/LS_nf13_S02_Parking_Lot_Shootout.LS_nf13_S02_Parking_Lot_Shootout",
+  "map": "/Game/GeneratedCutscenes/Maps/nf13_S02_Map.nf13_S02_Map",
+  "name": "LS_nf13_S02_Parking_Lot_Shootout",
+  "index": 2,
+  "tag": "S02"
+ }
+]

@@ -1,0 +1,645 @@
+MetaHuman for JUNE: the look changed, building a new one
+MetaHuman for JUNE: building (needs Epic's MetaHuman service, can take several minutes)
+  starting from Epic's 'Vivian' preset
+  ok: register for editing
+  ok: hair: bob
+  ok: no facial hair
+  ok: create the facial rig
+  ok: download high-resolution textures
+  ok: check it can be built
+  build into /Game/MetaHumans (can_build=True)
+  ok: assemble the MetaHuman
+MetaHuman for JUNE: built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 4982 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 2801 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6300 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 3716 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (navy)
+  torso profile JUNE: 40 rows, chest half width 22.2 cm
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (olive)
+  torso profile MAYA: 38 rows, chest half width 21.5 cm
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: building (needs Epic's MetaHuman service, can take several minutes)
+  starting from Epic's 'Trey' preset
+  ok: register for editing
+  ok: hair: buzz
+  ok: facial hair: stubble
+  ok: create the facial rig
+  ok: download high-resolution textures
+  ok: check it can be built
+  build into /Game/MetaHumans (can_build=True)
+  ok: assemble the MetaHuman
+MetaHuman for VANCE: built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: building (needs Epic's MetaHuman service, can take several minutes)
+  starting from Epic's 'Aoi' preset
+  ok: register for editing
+  ok: hair: bald
+  ok: facial hair: beard
+  ok: create the facial rig
+  ok: download high-resolution textures
+  ok: check it can be built
+  build into /Game/MetaHumans (can_build=True)
+  ok: assemble the MetaHuman
+MetaHuman for KORR: built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: building (needs Epic's MetaHuman service, can take several minutes)
+  starting from Epic's 'Isaiah' preset
+  ok: register for editing
+  ok: hair: short
+  ok: facial hair: mustache
+  ok: create the facial rig
+  ok: download high-resolution textures
+  ok: check it can be built
+  build into /Game/MetaHumans (can_build=True)
+  ok: assemble the MetaHuman
+MetaHuman for DELL: built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  torso profile VANCE: 41 rows, chest half width 22.1 cm
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  torso profile KORR: 40 rows, chest half width 22.4 cm
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+  torso profile DELL: 41 rows, chest half width 22.6 cm
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes June: 20320 triangles kept, 27072 dropped
+  clothes June: waist piece 6519 triangles from Epic's shorts
+  clothes June: 1 material slot(s)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes Maya: 20320 triangles kept, 27072 dropped
+  clothes Maya: waist piece 6519 triangles from Epic's shorts
+  clothes Maya: 1 material slot(s)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Vance: 20320 triangles kept, 27072 dropped
+  clothes Vance: waist piece 6436 triangles from Epic's shorts
+  clothes Vance: 1 material slot(s)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Korr: 20320 triangles kept, 27072 dropped
+  clothes Korr: waist piece 6436 triangles from Epic's shorts
+  clothes Korr: 1 material slot(s)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)
+  clothes Dell: 20320 triangles kept, 27072 dropped
+  clothes Dell: waist piece 6436 triangles from Epic's shorts
+  clothes Dell: 1 material slot(s)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for MAYA: already built (/Game/MetaHumans/Maya/BP_Maya)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Maya: tinted 2 piece(s) of Epic's outfit (red)
+MetaHuman for JUNE: already built (/Game/MetaHumans/June/BP_June)
+MetaHuman for VANCE: already built (/Game/MetaHumans/Vance/BP_Vance)
+MetaHuman for KORR: already built (/Game/MetaHumans/Korr/BP_Korr)
+MetaHuman for DELL: already built (/Game/MetaHumans/Dell/BP_Dell)
+  clothes June: tinted 2 piece(s) of Epic's outfit (gray)
+  clothes Vance: tinted 2 piece(s) of Epic's outfit (black)
+  clothes Korr: tinted 2 piece(s) of Epic's outfit (navy)
+  clothes Dell: tinted 2 piece(s) of Epic's outfit (charcoal)

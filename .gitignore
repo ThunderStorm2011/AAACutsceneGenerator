@@ -1,0 +1,28 @@
+# Python environments (recreate with setup_venv.py or start_server.bat)
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+
+# Generated files (rebuilt automatically on the next run)
+cache/
+Exports/
+
+# Piper voices download themselves into voices/ on first use (one is over GitHub's 100 MB limit)
+voices/*.onnx
+voices/*.onnx.json
+
+# Old Unreal 5.8 project backup (replaced by unreal_project/)
+backup_ue58_project/
+
+# Logs and run output
+*.log
+*_log.txt
+*_out.txt
+server_log.txt
+bench/diag*
+bench/done*.txt
+bench/results_portfail.json
+
+# Editor settings
+.idea/
